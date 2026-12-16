@@ -1,0 +1,33 @@
+{
+    "models": [
+        "random_forest",
+        "lightgbm",
+        "xgboost"
+    ],
+    "binary_threshold_source": "validation_f1",
+    "binary_thresholds": {
+        "random_forest": 0.24392371038237678,
+        "lightgbm": 0.09779458222870024,
+        "xgboost": 0.08699076622724533
+    },
+    "test_shapes": {
+        "binary": {
+            "X": [
+                18468,
+                67
+            ],
+            "y_classes": 2
+        },
+        "multiclass": {
+            "X": [
+                18468,
+                71
+            ],
+            "y_classes": 12
+        }
+    },
+    "binary_results_file": "..\\models\\ml\\evaluation\\binary_test_results.csv",
+    "multiclass_results_file": "..\\models\\ml\\evaluation\\multiclass_test_results.csv",
+    "multiclass_per_class_file": "..\\models\\ml\\evaluation\\multiclass_per_class_results.csv",
+    "figures_dir": "C:\\Users\\HOME\\Desktop\\Diplomski rad\\models\\ml\\evaluation\\figures"
+}

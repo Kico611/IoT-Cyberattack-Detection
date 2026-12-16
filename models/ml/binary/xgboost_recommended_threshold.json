@@ -1,0 +1,31 @@
+{
+    "model": "xgboost",
+    "selection_metric": "validation_f1_score",
+    "recommended_threshold": 0.08699076622724533,
+    "validation_metrics_at_recommended_threshold": {
+        "threshold": 0.08699076622724533,
+        "accuracy": 0.9981589776911415,
+        "balanced_accuracy": 0.9925928929193405,
+        "precision": 0.998374668914038,
+        "recall": 0.9995781099324976,
+        "specificity": 0.9856076759061834,
+        "f1_score": 0.9989760269847007,
+        "tn": 1849,
+        "fp": 27,
+        "fn": 7,
+        "tp": 16585
+    },
+    "validation_metrics_at_default_threshold_0.50": {
+        "threshold": 0.5,
+        "accuracy": 0.9959389213775178,
+        "balanced_accuracy": 0.9967943165766429,
+        "precision": 0.9997579425113464,
+        "recall": 0.9957208293153327,
+        "specificity": 0.997867803837953,
+        "f1_score": 0.9977353021106984,
+        "tn": 1872,
+        "fp": 4,
+        "fn": 71,
+        "tp": 16521
+    }
+}

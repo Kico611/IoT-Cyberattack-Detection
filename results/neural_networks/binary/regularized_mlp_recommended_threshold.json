@@ -1,0 +1,32 @@
+{
+  "model": "regularized_mlp",
+  "selection_metric": "validation_f1_score",
+  "recommended_threshold": 0.4212300479412079,
+  "validation_metrics_at_recommended_threshold": {
+    "threshold": 0.4212300479412079,
+    "accuracy": 0.9605263157894737,
+    "balanced_accuracy": 0.9740129597226705,
+    "precision": 0.9989306158394665,
+    "recall": 0.9570877531340405,
+    "specificity": 0.9909381663113006,
+    "f1_score": 0.977561636246114,
+    "tn": 1859,
+    "fp": 17,
+    "fn": 712,
+    "tp": 15880
+  },
+  "validation_metrics_at_default_threshold_0.50": {
+    "threshold": 0.5,
+    "accuracy": 0.960309724929608,
+    "balanced_accuracy": 0.9743651987342528,
+    "precision": 0.9990559506576877,
+    "recall": 0.9567261330761813,
+    "specificity": 0.9920042643923241,
+    "f1_score": 0.9774329608078569,
+    "tn": 1861,
+    "fp": 15,
+    "fn": 718,
+    "tp": 15874
+  },
+  "note": "Threshold selected only on validation data. Apply it once to the untouched test set."
+}

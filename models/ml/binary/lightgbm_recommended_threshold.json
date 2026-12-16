@@ -1,0 +1,31 @@
+{
+    "model": "lightgbm",
+    "selection_metric": "validation_f1_score",
+    "recommended_threshold": 0.09779458222870024,
+    "validation_metrics_at_recommended_threshold": {
+        "threshold": 0.09779458222870024,
+        "accuracy": 0.99848386398094,
+        "balanced_accuracy": 0.9937192610100072,
+        "precision": 0.9986152919927754,
+        "recall": 0.999698649951784,
+        "specificity": 0.9877398720682303,
+        "f1_score": 0.9991566773085959,
+        "tn": 1853,
+        "fp": 23,
+        "fn": 5,
+        "tp": 16587
+    },
+    "validation_metrics_at_default_threshold_0.50": {
+        "threshold": 0.5,
+        "accuracy": 0.9972384665367121,
+        "balanced_accuracy": 0.997281167176927,
+        "precision": 0.9996979034499426,
+        "recall": 0.9972275795564127,
+        "specificity": 0.9973347547974414,
+        "f1_score": 0.998461213529252,
+        "tn": 1871,
+        "fp": 5,
+        "fn": 46,
+        "tp": 16546
+    }
+}

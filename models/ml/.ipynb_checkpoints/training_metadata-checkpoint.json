@@ -1,0 +1,104 @@
+{
+    "random_state": 42,
+    "models": [
+        "random_forest",
+        "lightgbm",
+        "xgboost"
+    ],
+    "note": "Logistic Regression zamijenjena s LightGBM — prikladniji za nelinearne granice u network traffic podacima.",
+    "binary": {
+        "X_train_shape": [
+            86181,
+            67
+        ],
+        "X_val_shape": [
+            18468,
+            67
+        ],
+        "X_test_shape": [
+            18468,
+            67
+        ],
+        "target_distribution_train": {
+            "0": 8755,
+            "1": 77426
+        },
+        "target_distribution_val": {
+            "0": 1876,
+            "1": 16592
+        },
+        "target_distribution_test": {
+            "0": 1876,
+            "1": 16592
+        }
+    },
+    "multiclass": {
+        "X_train_shape": [
+            86181,
+            71
+        ],
+        "X_val_shape": [
+            18468,
+            71
+        ],
+        "X_test_shape": [
+            18468,
+            71
+        ],
+        "num_classes": 12,
+        "target_distribution_train": {
+            "0": 5425,
+            "1": 374,
+            "2": 66261,
+            "3": 2902,
+            "4": 26,
+            "5": 20,
+            "6": 1400,
+            "7": 701,
+            "8": 1813,
+            "9": 1407,
+            "10": 5675,
+            "11": 177
+        },
+        "target_distribution_val": {
+            "0": 1163,
+            "1": 80,
+            "2": 14199,
+            "3": 622,
+            "4": 6,
+            "5": 4,
+            "6": 300,
+            "7": 150,
+            "8": 388,
+            "9": 301,
+            "10": 1217,
+            "11": 38
+        },
+        "target_distribution_test": {
+            "0": 1162,
+            "1": 80,
+            "2": 14199,
+            "3": 622,
+            "4": 5,
+            "5": 4,
+            "6": 300,
+            "7": 151,
+            "8": 389,
+            "9": 302,
+            "10": 1216,
+            "11": 38
+        }
+    },
+    "validation_results_file": "..\\models\\ml\\validation_results.csv",
+    "feature_info_file": "..\\models\\ml\\feature_info.json",
+    "readiness_thresholds": {
+        "binary": {
+            "f1_macro": 0.9,
+            "accuracy": 0.9
+        },
+        "multiclass": {
+            "f1_macro": 0.8,
+            "accuracy": 0.8
+        }
+    }
+}

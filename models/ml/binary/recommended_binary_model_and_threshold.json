@@ -1,0 +1,7 @@
+{
+    "selected_model": "lightgbm",
+    "selection_metric": "validation_f1_score",
+    "recommended_threshold": 0.09779458222870024,
+    "validation_f1_score": 0.9991566773085959,
+    "validation_balanced_accuracy": 0.9937192610100072
+}

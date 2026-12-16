@@ -1,0 +1,4 @@
+task,model,epochs_trained,best_epoch_by_val_loss,best_val_loss,best_val_accuracy
+multiclass,basic_mlp,110,98,0.22116175293922424,0.9333983063697815
+multiclass,regularized_mlp,118,106,0.1963481307029724,0.9141758680343628
+multiclass,large_mlp,138,126,0.12789154052734375,0.9684318900108337

@@ -1,0 +1,2 @@
+model,preselected_final_model,threshold_source,threshold,accuracy,balanced_accuracy,precision,recall_sensitivity,specificity,f1_score,roc_auc,pr_auc_average_precision,tn,fp,fn,tp
+basic_mlp,True,validation_f1,0.2271072417497635,0.9657244964262508,0.9776150887318471,0.9991242884843936,0.9626928640308583,0.9925373134328358,0.9805703060253538,0.9833995960752786,0.9967595807866034,1862,14,619,15973

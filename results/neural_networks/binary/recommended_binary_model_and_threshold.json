@@ -1,0 +1,10 @@
+{
+  "selected_model": "basic_mlp",
+  "selection_metric": "validation_f1_score",
+  "recommended_threshold": 0.2271072417497635,
+  "validation_f1_score": 0.9807951895938152,
+  "validation_precision": 0.9988127968007998,
+  "validation_recall": 0.9634161041465766,
+  "validation_specificity": 0.9898720682302772,
+  "note": "Model and threshold selected only from validation results. Use this threshold once in final test evaluation."
+}
